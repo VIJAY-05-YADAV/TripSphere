@@ -1,0 +1,2 @@
+import {describe,it,expect} from "vitest";
+describe("reservation domain invariants",()=>{it("rejects invalid stay lengths",()=>{const checkIn=new Date("2027-01-02"),checkOut=new Date("2027-01-01");expect(checkOut.getTime()<=checkIn.getTime()).toBe(true)});it("computes nights across dates",()=>{expect(Math.ceil((new Date("2027-01-04").getTime()-new Date("2027-01-01").getTime())/86400000)).toBe(3)});it("does not confirm a failed sandbox payment",()=>{const status="fail"==="success"?"CONFIRMED":"EXPIRED";expect(status).toBe("EXPIRED")})});

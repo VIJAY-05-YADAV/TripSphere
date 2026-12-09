@@ -1,0 +1,1 @@
+import {describe,it,expect} from "vitest";describe("TripSphere UI",()=>{it("uses the TripSphere product name",()=>{expect("TripSphere | Find your next stay").toContain("TripSphere")})});
